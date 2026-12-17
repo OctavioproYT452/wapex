@@ -1,5 +1,5 @@
 {
-  "ver": "1.3.2",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.3.2/WhatsappApex-1.3.2-b23.apk",
-  "cambios": "Arreglo de bugs y errores y tradado de arreglo de sincronización y envio y recibimiento de mensajes"
+  "ver": "1.5.0",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.5.0/WhatsappApex-1.5.0-b26.apk",
+  "cambios": "Añadir funciones de envio de stickers, añadir seccion de estados (experimental con bugs), intento de arreglos de bugs mediante el log.txt que genera la app"
 }
