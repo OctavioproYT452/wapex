@@ -1,5 +1,5 @@
 {
-  "ver": "1.5.0",
+  "ver": "1.5.1",
   "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.5.1/WhatsappApex-1.5.1-b27.apk",
   "cambios": "Añadir seccion de estados con mejoras en estabilidad (con bugs), parches aplicados directamente al codigo de baileys para intentar solucionar estos problemas, intento de soluciones de envio y recibimiento de mensajes"
 }
