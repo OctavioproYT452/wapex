@@ -1,5 +1,5 @@
 {
-  "ver": "1.9.0",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.9.0/WhatsappApex-1.9.0-b35.apk",
-  "cambios": "Vista única estándar (sin descarga automática, descarga al abrir en media/vo, FLAG_SECURE y borrado al cerrar; audio al terminar/pausar, video al cerrar/salir, legado en 1 apertura). Vinculación con reintentos y backoff 1.5-3s (515 sin borrar creds), reacciones ❤️ con normalización LID y 1 reintento, validación de descargas/re-subida máx. 2, avisos baileys-aviso, backoff en historial (25s/30s/2m/10m, máx. 3 fallos) y filtro de puente caído tras arranque."
+  "ver": "1.11.1",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.11.1/WhatsappApex-1.11.2-b40.apk",
+  "cambios": "Rediseño de interfaz para asimilarse mas a WhatsApp y arreglo de unos bugs encontrados"
 }
