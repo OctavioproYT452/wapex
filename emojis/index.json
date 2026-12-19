@@ -1,1 +1,13 @@
-
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "ios_emoji",
+      "name": "iOS",
+      "version": "18.0",
+      "filename": "NotoColorEmoji.ttf",
+      "url": "https://raw.githubusercontent.com/OctavioproYT452/wapex/main/emojis/ios18/NotoColorEmoji.ttf",
+      "size_bytes": 6,
+    }
+  ]
+}
