@@ -16,6 +16,14 @@
       "url": "https://raw.githubusercontent.com/OctavioproYT452/wapex/main/emoji-styles/openmoji/OpenMoji-color-cbdt.ttf",
       "sizeBytes": 6792688,
       "preview": "😀🔥🚀❤️👍🎉"
+    },
+    {
+      "id": "FluentEmojiColor",
+      "name": "Fluent Emoji Color",
+      "file": "FluentEmojiColor.ttf",
+      "url": "https://raw.githubusercontent.com/tetunori/fluent-emoji-webfont/main/dist/FluentEmojiColor.ttf",
+      "sizeBytes": 87758820,
+      "preview": "😀🔥🚀❤️👍🎉"
     }
   ]
 }
