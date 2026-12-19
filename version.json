@@ -1,5 +1,5 @@
 {
-  "ver": "1.13.0",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.13.0/WhatsappApex-1.13.0-b43.apk",
-  "cambios": "Rediseño de Estados (menú, tarjeta de enlace, controles), Ajustes con secciones y pantalla de Perfil. Enlaces pulsables en estados y menos errores de descarga."
+  "ver": "1.14.0",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.14.0/WhatsappApex-1.14.0.apk",
+  "cambios": "Ya funcionan: publicar estados (texto, foto, video), republicar, reenviar, avisos por contacto, quién vio tu estado, bloquear, editar nombre/info/foto, privacidad, QR, copia de seguridad y vaciar chats."
 }
