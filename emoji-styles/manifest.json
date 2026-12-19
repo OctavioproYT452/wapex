@@ -4,8 +4,7 @@
     {
       "id": "ios_emoji",
       "name": "iOS",
-      "version": "18.0",
-      "filename": "NotoColorEmoji.ttf",
+      "file": "NotoColorEmoji.ttf",
       "url": "https://raw.githubusercontent.com/OctavioproYT452/wapex/main/emojis/ios18/NotoColorEmoji.ttf",
       "size_bytes": 7297112,
       "preview": "😀🔥🚀❤️👍🎉"
