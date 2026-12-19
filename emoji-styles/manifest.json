@@ -3,7 +3,7 @@
   "styles": [
     {
       "id": "ios_emoji",
-      "name": "iOS",
+      "name": "iOS 18",
       "file": "NotoColorEmoji.ttf",
       "url": "https://raw.githubusercontent.com/OctavioproYT452/wapex/main/emoji-styles/ios18/NotoColorEmoji.ttf",
       "sizeBytes": 7297112,
