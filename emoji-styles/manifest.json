@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "packs": [
+  "styles": [
     {
       "id": "ios_emoji",
       "name": "iOS",
