@@ -14,6 +14,20 @@
       ],
       "hasTextFont": false,
       "hasEmojiFont": false
+    },
+    {
+      "id": "apex-2",
+      "name": "Apex 2 Animated",
+      "author": "Octavio",
+      "version": "1.0.0",
+      "descripción": "Liquid Glass, Fondo Amoled, fondos animados y con sonido en chats",
+      "zip": "apex-2/Apex-2-animated.zip",
+      "previews": [
+        "apex-2/Apex-2-animated_chat-bg.png",
+        "apex-2/Apex-2-animated_main-bg.png"
+      ],
+      "hasTextFont": false,
+      "hasEmojiFont": false
     }
   ]
 }
