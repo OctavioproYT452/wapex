@@ -1,1 +1,19 @@
-
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "apex-1",
+      "name": "Apex 1",
+      "author": "Octavio",
+      "version": "1.0.0",
+      "description": "Liquid Glass, fondo amoled, etc.",
+      "zip": "apex-1/apex-1.zip",
+      "previews": [
+        "apex-1/apex-1_main-bg.png",
+        "apex-1/apex-1_chat-bg.png"
+      ],
+      "hasTextFont": false,
+      "hasEmojiFont": true
+    }
+  ]
+}
