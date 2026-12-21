@@ -7,10 +7,10 @@
       "author": "Octavio",
       "version": "1.0.0",
       "description": "Liquid Glass, fondo amoled, etc.",
-      "zip": "apex-1/apex-1.zip",
+      "zip": "apex-1/Apex-1.zip",
       "previews": [
-        "apex-1/apex-1_main-bg.png",
-        "apex-1/apex-1_chat-bg.png"
+        "apex-1/Apex-1_main-bg.png",
+        "apex-1/Apex-1_chat-bg.png"
       ],
       "hasTextFont": false,
       "hasEmojiFont": false
