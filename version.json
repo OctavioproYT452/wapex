@@ -1,5 +1,5 @@
 {
-  "ver": "1.19.1",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.19.1/WhatsappApex-1.19.1-b54.apk",
-  "cambios": "Canales desactivados (sin consultas de red); Novedades ahora muestra Estados recientes y vistos. Nombres de contactos desde la agenda de Android (permiso de contactos) y reintento de LID descartados."
+  "ver": "1.24.3",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.24.3/WhatsappApex-1.24.3.apk",
+  "cambios": "Visor de estados: la navegación (siguiente, anterior y paso entre contactos) ya no usa valores viejos y no se traba."
 }
