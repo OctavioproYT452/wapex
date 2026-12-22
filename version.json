@@ -1,5 +1,5 @@
 {
-  "ver": "1.26.0",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.26.0/WhatsappApex-1.26.0-b68.apk",
-  "cambios": "Pantalla Personalización rediseñada con pestañas (Fondos, Temas, Fuentes, Estilo), tarjetas ordenadas y botones que ya no se cortan."
+  "ver": "1.29.1",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.29.1/WhatsappApex-1.29.1.apk",
+  "cambios": "Reconexión más estable: espera 2 s tras volver la red, versión de WhatsApp fija por sesión, tareas de fondo escalonadas tras vaciar la cola offline y contadores de diagnóstico."
 }
