@@ -1,5 +1,5 @@
 {
   "ver": "1.57.0",
-  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.57.0/WhatsappApex-1.57.0.apk",
+  "url": "https://github.com/OctavioproYT452/wapex/releases/download/v1.57.0/WhatsappApex-1.57.0-b112.apk",
   "cambios": "• Motor actualizado a Node 24.24.0\n• Compatible con arm64, arm32 y x86_64 (según las librerías disponibles al compilar)\n• Pantalla de verificación de compatibilidad en la primera apertura\n• Reparación automática del motor sin tocar tu sesión ni tus chats"
 }
